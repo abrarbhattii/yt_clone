@@ -1,0 +1,160 @@
+.video-grid{
+  display: grid;
+  /* applying on main div */
+  /* grid-template-columns: 1fr 1fr 1fr;  */
+  column-gap: 16px;
+  row-gap: 20px;
+}
+
+@media (max-width:660px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+  .vtitle{
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .vauthor, .vstats{
+    font-size: 12px;
+  }
+  .vtime{
+    font-size: 10px;
+  }
+}
+
+@media (min-width:660px) and (max-width:1000px) {
+  .video-grid{
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .vtitle{
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .vauthor, .vstats{
+    font-size: 12px;
+  }
+  .vtime{
+    font-size: 10px;
+  }
+}
+
+@media (min-width:1000px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  .vtitle{
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .vauthor, .vstats{
+    font-size: 14px;
+  }
+  .vtime{
+    font-size: 12px;
+  }
+
+  
+}
+
+.up{
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.thumbnail{
+  width: 100%;
+} 
+
+.vtime{
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  border-radius: 2px;
+  background-color: rgba(19, 18, 18, 0.8);
+  color: white;
+  padding: 3px 5px;
+}
+
+/* down */
+.video-infi-grid{
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+  .channel-pic{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+  }
+
+  .vtitle{
+    margin-top: 0;
+    /* font-size: 14px; */
+    font-weight: 500;
+    /* line-height: 22px; */
+    margin-bottom: 12px;
+  }
+
+  .vtitle a{
+    color: black;
+    text-decoration: none;
+  }
+
+  .vauthor, .vstats{
+    color: rgb(97, 97, 97);
+    margin-bottom: 4px;
+  }
+
+  /* channel tootlip */
+  .left{
+    position: relative;
+    /* match thr height of
+    left grid box to math 
+    the image height for
+    tooltip:hover effect */
+    height: 40px;
+  }
+  .ch-tooltip{
+    position: absolute;
+    left: 0;
+    top: 50px;
+    width: 200px;
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    background-color: white;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+    padding: 20px 16px;
+    border-radius: 10px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    z-index: 100;
+    pointer-events: none;
+  }
+
+  .left:hover .ch-tooltip{
+    opacity: 1;
+  }
+
+  .lftpic img{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+  }
+
+  .ritinfo{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  
+  .uprightinfo{
+    font-weight: bold;
+  }
+
+  .downrightinfo{
+    color: rgb(141, 140, 140);
+  }
+
+
+

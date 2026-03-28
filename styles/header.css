@@ -1,0 +1,151 @@
+.header{
+    display: flex;
+    height: 70px;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom: 1px solid rgb(228, 223, 223);
+    z-index: 100;
+}
+
+.left-section{
+    display: flex;
+    align-items: center;
+    width: 200px;
+    padding-left: 10px;
+}
+
+.menu{
+    height: 24px;
+    width: 24px;
+    margin-right: 20px;
+}
+
+.logo{
+    width: 100px;
+    height: 24px;
+}
+
+.middle-section{
+    flex: 1;
+    margin-left: 35px;
+    margin-right: 35px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.search-bar{
+    flex: 1;
+    height: 36px;
+    border-radius: 2px;
+    border: 1px solid rgb(196, 195, 195);
+    padding-left: 10px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    font-size: 16px;
+    width: 0;
+    border-start-start-radius: 50px;
+    border-end-start-radius: 50px;
+}
+
+.search-bar::placeholder{
+   font-size: 15px;
+}
+
+ /* img inside button */
+.search,.voice{
+    height: 24px;
+    width: 24px;   
+}
+
+.sbtn,.vbtn{
+    background-color: rgb(228, 224, 224);
+    border: 1px solid rgb(196, 195, 195);
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.sbtn{
+    width: 60px;
+    margin-left: -1px;
+    border-start-end-radius: 50px;
+    border-end-end-radius: 50px;
+}
+
+.vbtn{
+    border-radius: 20px;
+    margin-left: 10px
+}
+
+.right-section{
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 15px;
+    /* for not shrinking */
+    flex-shrink: 0;
+}
+
+.upload,.ytapps,.upload-ico,.ytapps-ico,
+.notification,.notification-ico,
+.mychpic,.mychpic-ico{
+    width: 30px;
+    height: 30px;
+}
+
+.mychpic-ico{
+    border-radius: 15px;
+}
+
+.notification{
+    position: relative;
+  }
+
+  .notifications-count{
+    position: absolute;
+    top: -2px;
+    right: -1px;
+    background-color: rgb(184, 6, 6);
+    color: white;
+    font-size: 11px;
+    padding: 2px 5px;
+    border-radius: 10px;
+  }
+
+  .tooltip-parent{
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+
+  .tooltip{
+    position: absolute;
+    bottom: -30px;
+    background-color: gray;
+    color: white;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    /* it disables all the cursor pointer events */
+    pointer-events: none;
+    /* it causes the text to appea
+     at one line only causes spaces 
+     not to wrap at next line
+     */
+    white-space: nowrap;
+  }
+
+  .tooltip-parent:hover .tooltip{
+    opacity: 1;
+    transition: opacity 0.15s;
+  }
